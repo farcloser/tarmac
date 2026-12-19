@@ -1,0 +1,10 @@
+description: "A dependency-free shell script that installs a per-user Homebrew, at a pinned release, on a fresh Mac"
+topics:
+  - automation
+  - bootstrap
+  - command-line
+  - desktop
+  - homebrew
+  - macos
+  - setup
+  - shell-script
