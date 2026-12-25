@@ -88,8 +88,8 @@ fs::ensuredir "${POSH_LOG:-$HOME/transient/log}/homebrew"
 # that commit or the fetch fails. Renovate moves the pair (see renovate.json).
 # The repository is configured the way `brew update` configures one it has to
 # create, so brew updates itself from there.
-BREW_TAG="7.0.21"
-BREW_REV="013bf00d550d9645bbbb3bc62071157d5069ec9f"
+BREW_TAG="7.0.22"
+BREW_REV="32a8866f741cf6a8768c5ce368005f2c52a9b1f0"
 brew_home="${POSH_BIN:-$HOME/Applications}/homebrew"
 logger::info "Installing Homebrew $BREW_TAG"
 git init -q "$brew_home"
